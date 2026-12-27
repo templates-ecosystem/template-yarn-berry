@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.1.2",
-    "@yarnpkg/sdks": "^3.3.1",
+    "@yarnpkg/sdks": "^3.3.2",
     "eslint": "^10.8.0",
     "eslint-plugin-unicorn": "^72.0.0",
     "tsdown": "^0.22.14",
@@ -39,5 +39,5 @@
   "engines": {
     "node": ">=22"
   },
-  "packageManager": "yarn@4.18.0"
+  "packageManager": "yarn@4.19.0"
 }
