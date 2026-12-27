@@ -3,11 +3,11 @@
 ### 📚 Template stack
 - **Yarn Berry**
 - **ESLint**
-- **pkgroll**
+- **tsdown**
 - **TypeScript**
 
 <a href="https://github.com/tandpfun/skill-icons">
-  <img align="center" src="https://skills-icons.vercel.app/api/icons?i=yarn,eslint,pkgroll,ts" />
+  <img align="center" src="https://skills-icons.vercel.app/api/icons?i=yarn,eslint,tsdown,ts" />
 </a>
 
 ### ⬇️ Clone
