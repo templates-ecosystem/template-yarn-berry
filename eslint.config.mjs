@@ -5,7 +5,7 @@ import pluginUnicorn from 'eslint-plugin-unicorn'
 export default defineConfig({
   extends: [
     pluginTypescript.configs.recommended,
-    pluginUnicorn.configs.recommended,
+    pluginUnicorn.configs.recommended
   ],
   rules: {
     'comma-dangle': [1, 'never'],
